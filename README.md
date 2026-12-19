@@ -21,7 +21,7 @@ Here: https://github.com/jeija/bluefluff
 
 # So what's Missing?
 
-I have to extract tu003550.dlc, tu010040.dlc, etc. i have extracted tu002560, tu002770, tu003150, tu003410, and tu012700 just yet.
+I have to extract tu010040.dlc, etc. i have extracted tu002560, tu002770, tu003150, tu003410, and tu012700 just yet.
 
 # What DLCs you cant extract?
 
