@@ -3,7 +3,7 @@ import os
 
 os.makedirs("chunks", exist_ok=True)
 
-dlcfile = 'tu012640.dlc'
+dlcfile = 'tu003410.dlc'
 with open(dlcfile, 'rb') as f:
     dlcdata = bytearray(f.read())
 
