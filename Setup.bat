@@ -1,3 +1,4 @@
+@echo off
 cd C:\Users\%USERNAME%\Downloads\furbya18-main\furbya18-main
 echo also please extract furbya18 before runnin the files ^_^
 python extract_audio.py
