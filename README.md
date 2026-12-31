@@ -26,3 +26,6 @@ I have alot to extract, i have the tu01xxxx, and tu02xxxx.dlc files until this i
 # What DLCs you cant extract?
 
 i cant extract tu002350.dlc, tu002880.dlc, because they were both copies of tu002560 (tu002350), and tu002770 (tu002880)
+
+
+credits to Jeija, pdjstone, bunsoootchi, lib-fluff-so (Furby-Reconnect), etc.
