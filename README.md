@@ -7,6 +7,9 @@ FurbyA18 - Where audio from the DLCs belong
 # THOSE FILES ARE LOST MEDIA
 I downloaded them in my computer, once i check furbyconnectfiles, nothing showed up, so i did my idea to actually bring this repository back.
 
+# What does FurbyA18 Support?
+This is for Windows only, to install, you need to first run install.bat before TOUCHING anything... but you need to extract after downloading a zip file of FurbyA18, in the green button
+it sadly wouldn't support Linux, Android, iOS, macOS, OsX, iPadOS, and Raspberry Pi ;-;
 # Why is it lost media?
 
 The original owner deleted the repository for an unknown reason.
